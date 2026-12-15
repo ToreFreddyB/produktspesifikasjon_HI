@@ -1,0 +1,12 @@
+metadataId: e9755acf-108f-4cc8-93b0-9140bb664961
+output_directory: produktspesifikasjon
+product_slug: bentisk_sekundaerproduksjon_produksjonsdata_bomtral
+updated: '2026-12-15'
+outputs: geopackage
+scopes:
+- name: Bentisk sekundærproduksjon bomtrål
+  url: https://sosi.geonorge.no/svn/SOSI/SOSI%20Del%203/Havforskningsinstituttet/BentiskSekund%C3%A6rproduksjonBomtr%C3%A5l-20270101.xml
+  generator: xmi
+  description: Datamodell (SOSI UML (XMI))
+  package: EAPK_962ECA8A_03FA_485f_BB4D_716CBF538865
+  package_name: Bentisk sekundærproduksjon bomtrål
