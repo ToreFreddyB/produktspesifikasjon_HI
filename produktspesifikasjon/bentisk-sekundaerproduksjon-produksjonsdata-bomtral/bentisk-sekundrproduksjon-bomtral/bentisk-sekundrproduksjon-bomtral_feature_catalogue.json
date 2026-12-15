@@ -1,0 +1,176 @@
+[
+  {
+    "name": "BentiskSekundærprodBomtrål",
+    "description": "Stasjon der kartleggingsprosjektet Marine Grunnkart I Kystsonen har samlet inn videomateriale.",
+    "attributes": [
+      {
+        "name": "posisjon",
+        "type": "GM_Point",
+        "description": "sted som objektet eksisterer på.\nLocation where the object exists",
+        "cardinality": "1"
+      },
+      {
+        "name": "stasjonId",
+        "type": "CharacterString",
+        "description": "Referansestasjonsnummer (innen Mareano).",
+        "cardinality": "1",
+        "taggedValues": {
+          "SOSI_navn": "STASJONID"
+        }
+      },
+      {
+        "name": "toktNummer",
+        "type": "CharacterString",
+        "description": "toktnummer ved Havforskningsinstituttet.\n-- Definition --\nCruise number at IMR.",
+        "cardinality": "1",
+        "taggedValues": {
+          "SOSI_navn": "TOKTNUMMER"
+        }
+      },
+      {
+        "name": "antallPrøverBenyttet",
+        "type": "Integer",
+        "description": "antall prøver brukt i beregningen\nnumber of samples used in the calculation",
+        "cardinality": "1",
+        "taggedValues": {
+          "SOSI_navn": "PRØVENUMMER"
+        }
+      },
+      {
+        "name": "redskap",
+        "type": "CharacterString",
+        "description": "type redskap benyttet for prøvetakingen.\n-- Definition --\nName of equipment used for the sampling.",
+        "cardinality": "1",
+        "taggedValues": {
+          "SOSI_navn": "REDSKAP"
+        }
+      },
+      {
+        "name": "lengdegrad",
+        "type": "Real",
+        "description": "Lengdegrad (desimalgrad) for midtpunkt av trålhal.",
+        "cardinality": "1",
+        "taggedValues": {
+          "SOSI_navn": "LENGDEGRAD"
+        }
+      },
+      {
+        "name": "breddegrad",
+        "type": "Real",
+        "description": "Breddegrad (desimalgrad) for midtpunkt av trålhal.",
+        "cardinality": "1",
+        "taggedValues": {
+          "SOSI_navn": "BREDDEGRAD"
+        }
+      },
+      {
+        "name": "bunndyp",
+        "type": "Integer",
+        "description": "Bunndyp på midtpunkt av trålhal.",
+        "cardinality": "1",
+        "taggedValues": {
+          "SOSI_navn": "BUNNDYP"
+        }
+      },
+      {
+        "name": "produksjon_kJ_m2_medKolonidyr",
+        "type": "Real",
+        "description": "Beregnet bentisk sekundærproduksjon med kolonidannende dyr (Årlig produksjon i kJoule per kvadratmeter)",
+        "cardinality": "1",
+        "taggedValues": {
+          "SOSI_navn": "KILOJOULE_PR_KVADRATMETER_PR_ÅR"
+        }
+      },
+      {
+        "name": "produksjon_kJ_m2_utenKolonidyr",
+        "type": "Real",
+        "description": "Beregnet bentisk sekundærproduksjon uten kolonidannende dyr (Årlig produksjon i kJoule per kvadratmeter)",
+        "cardinality": "1",
+        "taggedValues": {
+          "SOSI_navn": "KILOJOULEPRM2UTENKOLONIDYR"
+        }
+      },
+      {
+        "name": "identifikasjon",
+        "type": "Identifikasjon",
+        "description": "unik identifikasjon av et objekt",
+        "cardinality": "1",
+        "attributes": [
+          {
+            "name": "lokalId",
+            "type": "CharacterString",
+            "description": "lokal identifikator av et objekt\n\nMerknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.",
+            "cardinality": "1",
+            "taggedValues": {
+              "SOSI_navn": "LOKALID"
+            }
+          },
+          {
+            "name": "navnerom",
+            "type": "CharacterString",
+            "description": "navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI\n\nEksempel: http://data.geonorge.no/SentraltStedsnavnsregister/1.0\n\nMerknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no",
+            "cardinality": "1",
+            "taggedValues": {
+              "SOSI_navn": "NAVNEROM"
+            }
+          },
+          {
+            "name": "versjonId",
+            "type": "CharacterString",
+            "description": "identifikasjon av en spesiell versjon av et geografisk objekt (instans)",
+            "cardinality": "0..1",
+            "taggedValues": {
+              "SOSI_navn": "VERSJONID"
+            }
+          }
+        ],
+        "typeDescription": "Unik identifikasjon av et objekt i et datasett, forvaltet av den ansvarlige produsent/forvalter, og kan benyttes av eksterne applikasjoner som stabil referanse til objektet.\n\nMerknad 1: Denne objektidentifikasjonen må ikke forveksles med en tematisk objektidentifikasjon, slik som f.eks bygningsnummer.\n\nMerknad 2: Denne unike identifikatoren vil ikke endres i løpet av objektets levetid, og ikke gjenbrukes i andre objekt."
+      },
+      {
+        "name": "kvalitet",
+        "type": "Posisjonskvalitet",
+        "description": "beskrivelse av kvaliteten på stedfestingen\nMerknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.",
+        "cardinality": "1",
+        "attributes": [
+          {
+            "name": "målemetode",
+            "type": "Målemetode",
+            "description": "metode for måling i grunnriss (x,y), og høyde (z) når metoden er den samme som ved måling i grunnriss",
+            "cardinality": "1",
+            "valueDomain": {
+              "kind": "codelist",
+              "definition": "metode som ligger til grunn for registrering av posisjon\n\n\n-- Definition - -\nmethod on which registration of position is based",
+              "asDictionary": "true",
+              "codeList": "https://register.geonorge.no/sosi-kodelister/generelle-konsepter/4.5/m%C3%A5lemetode"
+            }
+          }
+        ],
+        "typeDescription": "beskrivelse av kvaliteten på stedfestingen"
+      },
+      {
+        "name": "datauttaksdato",
+        "type": "DateTime",
+        "description": "dato for uttak fra en database\nMerknad:\nSkiller seg fra Kopidato ved at en ikke skiller på om det er uttak fra en originaldatabase eller en kopidatabase.",
+        "cardinality": "1",
+        "taggedValues": {
+          "SOSI_navn": "DATAUTTAKSDATO"
+        }
+      },
+      {
+        "name": "opphav",
+        "type": "CharacterString",
+        "description": "referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde\nMerknad:\nKan også beskrive navn på person og årsak til oppdatering",
+        "cardinality": "1",
+        "taggedValues": {
+          "SOSI_navn": "OPPHAV"
+        }
+      }
+    ],
+    "abstract": false,
+    "relationships": {
+      "inheritance": [],
+      "associations": []
+    },
+    "package": "BentiskSekundærproduksjonBomtrål-20270101"
+  }
+]
