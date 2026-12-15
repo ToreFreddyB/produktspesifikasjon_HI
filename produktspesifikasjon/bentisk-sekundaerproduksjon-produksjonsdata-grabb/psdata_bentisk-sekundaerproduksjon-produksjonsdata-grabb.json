@@ -1,0 +1,338 @@
+{
+  "overview": "Denne produktspesifikasjonen er autogenerert fra metadata i Geonorge og datamodell fra SOSI modellregister og/eller OGC API Features. Noe ekstra informasjon kan ha blitt lagt til gjennom manuell prosess. Produktspesifikasjonen er i henhold til standarden: 'Geografisk informasjon - Dataproduktspesifikasjoner' (ISO19131:2022)",
+  "title": "Bentisk sekundærproduksjon (produksjonsdata) grabb",
+  "format": "text/html",
+  "date": {
+    "creation": "2025-03-07",
+    "revision": "2026-06-23"
+  },
+  "language": "nor",
+  "contact": {
+    "individualName": "Mona M. Fuhrmann",
+    "organizationName": "Havforskningsinstituttet",
+    "logo": "https://register.geonorge.no/data/organizations/971349077_hi_liten.png",
+    "electronicMailAddress": "mona.maria.fuhrmann@hi.no",
+    "role": "owner"
+  },
+  "identificationSection": {
+    "title": "Bentisk sekundærproduksjon (produksjonsdata) grabb",
+    "abstract": "Bentisk sekundærproduksjon med kolonidannende dyr (Årlig produksjon i kJoule per kvadratmeter) fra grabb i norske havområder som er undersøkt av MAREANO. \n\nDatasettet er en del av den tematiske datasettserien «Produktivitet – Bentisk sekundærproduksjon», som består av datasett med modellert sekundærproduksjon (årlig produksjon i kilojoule per kvadratmeter) fra innsamlingsredskapene grabb og bomtrål som tematiske datasett, med og uten kolonidannende dyr i spesifikke områder som er undersøkt av MAREANO programmet.",
+    "purpose": {
+      "summary": "Forskning og formidling",
+      "useCase": {
+        "name": "Bruksområde",
+        "summary": "Datasettet kan brukes som et verktøy for marin areal- og miljøplanlegging, sårbarhetsanalyser og i forbindelse med å vurdere effekter av aktiviteter på havbunnen. Dataene finner applikasjon i økosystem-modeller og næringsnett-analyser der energiflyten er av særlig interesse."
+      }
+    },
+    "topicCategory": [
+      "Kyst og sjø"
+    ],
+    "spatialRepresentationType": "Vektor",
+    "spatialResolution": {
+      "equivalentScale": "50000"
+    },
+    "supplementalInformation": "Beregning av bentisk sekundærproduksjon: \n\nSekundærproduksjon er estimert for hver stasjon ved å bruke den empiriske modellen utviklet av Brey (2001, 2012). Denne modellen bruker kunstige nevrale nettverk (ANN) for å estimere produktivitet (P/B y-1) fra følgende parametere: gjennomsnittlig kroppsmasse i energi (joule), gjennomsnittlig årlig bunnvannstemperatur (°C), dybde (m) og artsparametere (taksonomiske, funksjonelle og miljømessige parametere, samt en markør for kommersiell utnyttelse). Modellen er implementert i R pakken BenthicPro (version 1.0., Andresen & Brey 2018). Basis for produksjonsberegninger er bentisk biomasse fra prøver tatt med grabb og bomtrål (innsamlingsmetodikk). Gjennomsnittlig kroppsmasse for hver takson per stasjon ble kalkulert ved å dele biomasse på dens forekomst (tetthet) og ble konverterte til energi (kJ per gram våtvekt) ved hjelp av tilgjengelige konverteringsfaktorer fra Brey sin publisert database (Brey et al. 2010) og en nyere database kompilert av Gogina et al. (2022). Når ingen konverteringsfaktor var tilgjengelig på artsnivå, ble konverteringsfaktoren for den neste høyere taksonomiske rang brukt (mest på familie nivå). Informasjon om taksonomi og funksjonelle egenskaper brukt som inputparametere ble samlet fra litteraturen og online ressurser, blant annet «Arctic trait database» (Degen et al. 2019). For børstemark ble publikasjonene av Fauchald (1979) og den oppdaterte versjonen av Jumars et al. (2015) brukt til å samle informasjon om fôringsatferd. For marine isopoder ble i tillegg informasjon fra https://bmig.org.uk/species/ samlet inn. \nMarkøren for kommersiell utnyttelse ble alltid satt til null siden ingen arter har blitt kommersielt utnyttet. Dybde ble tatt fra stasjonsmålinger. Gjennomsnittlig årlig bunntemperatur fra 2006-2020 ble tatt fra SVIM modellen i Barentshavet (4 km opplysning), se Lien et al. (2014) for detaljer. Modellen dekker ikke alle kystnære stasjoner, så for disse stasjonene blir det tatt verdier fra nærmeste stasjon. \nBentisk produksjon (P) ble så beregnet fra P = P/B (y-1) * B (kJ m-1 y-1) for hver taxon på hver stasjon. Totale produksjonsestimater per stasjon er da gitt som summen av produksjonen av alle taxa på hver stasjon. P/B-verdier per stasjon er beregnet fra summert produksjon over summert Biomasse (P/B).\n\nPelagiske dyr, meiofauna og juvenile dyr ble ekskludert fra produksjonsestimater. For kolonidannende dyr er det ikke mulig å bestemme individuell kroppsmasse, og produksjonsbergening innebærer en del usikkerhet. I tillegg er skorpedannende dyr ofte knust. Fragmenter er som regel ekskludert fra beregningene. For hele kolonier, for eksempel koralldyr, er antall beregnet fra antall tellbare kolonier, eller satt til 1 om antall ikke er tilgjengelig. For grabbprøver er det rapportert lite kolonidyr, men for bomtrålprøver utgjør disse dyrene en større del av biomassen. Med hensyn til denne usikkerheten presenteres bentisk sekundærproduksjon både med og uten kolonidannende dyr.\n\nLenker til videre informasjon finnes i produktarket.",
+    "uniqueId": "https://data.geonorge.no/sosi/artsmangfold/bentisk_sekunderproduksjon_grabb",
+    "keyword": [
+      "Bentisk sekundærproduksjon",
+      "kolonidannende dyr",
+      "mareano",
+      "havbunn",
+      "marin areal- og miljøplanlegging",
+      "sårbarhetsanalyser",
+      "Vurdering av effekter av aktiviteter på havbunnen",
+      "energiflyt næringsnett økosystemmodeller",
+      "Havområder",
+      "Natur"
+    ],
+    "restriction": {
+      "legalConstraints": {
+        "accessConstraints": "Åpne data",
+        "useConstraints": "Lisens",
+        "license": "Creative Commons BY 4.0 (CC BY 4.0)",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "securityConstraints": {
+        "classification": "Ugradert"
+      }
+    },
+    "contact": [
+      {
+        "individualName": "Mona M. Fuhrmann",
+        "organizationName": "Havforskningsinstituttet",
+        "electronicMailAddress": "mona.maria.fuhrmann@hi.no",
+        "role": "owner"
+      },
+      {
+        "individualName": "datahjelp@hi.no",
+        "organizationName": "Havforskningsinstituttet",
+        "electronicMailAddress": "datahjelp@hi.no",
+        "role": "pointOfContact"
+      },
+      {
+        "individualName": "datahjelp@hi.no",
+        "organizationName": "Havforskningsinstituttet",
+        "electronicMailAddress": "datahjelp@hi.no",
+        "role": "publisher"
+      }
+    ],
+    "maintenance": "Etter behov",
+    "extent": {
+      "geographicDescription": [
+        "Norske havområder"
+      ]
+    },
+    "date": {
+      "creation": "2025-03-07",
+      "publication": "2025-03-07",
+      "revision": "2026-06-23"
+    },
+    "language": "nor"
+  },
+  "scopeSection": [
+    {
+      "specificationScope": {
+        "scopeIdentification": "Hele datasettet",
+        "level": "dataset",
+        "levelDescription": "Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser"
+      }
+    },
+    {
+      "specificationScope": {
+        "scopeIdentification": "BentiskSekundærproduksjonGrabb-20270101",
+        "level": "dataset",
+        "levelDescription": "Datamodell (SOSI UML (XMI))"
+      }
+    }
+  ],
+  "referenceSystemSection": {
+    "spatialReferenceSystem": [
+      {
+        "code": "EPSG:25833",
+        "name": "EUREF89 UTM sone 33, 2d"
+      },
+      {
+        "code": "EPSG:3035",
+        "name": "EUREF89 / ETRS89-LAEA Europe"
+      },
+      {
+        "code": "EPSG:4258",
+        "name": "EUREF 89 Geografisk (ETRS 89) 2d"
+      },
+      {
+        "code": "EPSG:25833",
+        "name": "EUREF89 UTM sone 33, 2d"
+      }
+    ]
+  },
+  "dataQualitySection": {
+    "scope": {
+      "level": "dataset"
+    },
+    "report": [
+      {
+        "nameOfMeasure": "SOSI produktspesifikasjon: Bentisk sekundærproduksjon (produksjonsdata) grabb",
+        "descriptiveResult": "Dataene er ikke vurdert iht produktspesifikasjonen"
+      },
+      {
+        "nameOfMeasure": "Sosi applikasjonsskjema",
+        "descriptiveResult": "GML-filer er ikke vurdert i henhold til applikasjonsskjema"
+      },
+      {
+        "nameOfMeasure": "Prosentvis oppfyllelse av FAIR-prinsipper",
+        "measureDescription": "Angir fullstendighet i forhold til krav fra FAIR-prinsippene (The FAIR Guiding Principles for scientific data management and stewardship)",
+        "result": "85"
+      }
+    ]
+  },
+  "maintenanceSection": {
+    "maintenanceAndUpdateFrequency": "Etter behov",
+    "maintenanceAndUpdateStatement": "Kontinuerlig oppdatert"
+  },
+  "dataCaptureAndProductionSection": {
+    "DataAcquisitionAndProcessing": {
+      "dataCaptureStatement": "Sekundærproduksjon er beregnet for prøver fra hver lokalitet (stasjon) ved å bruke en empirisk modell utviklet av Brey (2001, 2012). Denne modellen bruker kunstige nevrale nettverk (ANN) for å estimere produktivitet (P/B y-1) fra følgende parametere: gjennomsnittlig kroppsmasse i energi (joule), gjennomsnittlig årlig bunnvanntemperatur (°C), dybde (m) og artsparametere: Taksonomiske, funksjonelle og miljømessige parametere, samt en markør for kommersiell utnyttelse. Modellen er implementert i R-pakken BenthicPro (version 1.0., Andresen & Brey 2018). Basis for produksjonsberegninger er bentisk biomasse fra prøver tatt med grabb og bomtrål. Gjennomsnittlig kroppsmasse for hver takson per stasjon er beregnet ved å dele biomasse på dens forekomst (tetthet) og konvertert til energi (kJ per gram våtvekt) ved hjelp av tilgjengelige konverteringsfaktorer fra Brey sin publiserte database (Brey et al. 2010), og en nyere database kompilert av Gogina et al. (2022). Der ingen konverteringsfaktor var tilgjengelig på artsnivå, er konverteringsfaktoren for den neste høyere taksonomiske rang brukt, mest på familienivå. Informasjon om taksonomi og funksjonelle egenskaper brukt som inputparametere er samlet fra litteraturen og onlineressurser, blant annet «Arctic trait database» (Degen et al. 2019). For børstemark er publikasjoner av Fauchald (1979) og den oppdaterte versjonen av Jumars et al. (2015) brukt til å samle informasjon om fôringsatferd. For marine isopoder er i tillegg informasjon fra https://bmig.org.uk/species/ samlet inn. Se under «lenker» i produktarket for mer informasjon. Markøren for kommersiell utnyttelse er alltid satt til null, siden ingen av artene har blitt kommersielt utnyttet. Dybde er fartøyets målinger av dyp ved prøvetagningslokaliteten. Gjennomsnittlig årlig bunntemperatur fra 2006-2020 kommer fra SVIM modellen i Barentshavet (4 km oppløsning), se Lien et al. (2014) for detaljer. Modellen dekker ikke alle kystnære stasjoner, så for disse stasjonene er det tatt verdier fra nærmeste stasjon. \nBentisk produksjon (P) er så beregnet fra P = P/B (y-1) * B (kJ m-1 y-1) for hver taxon på hver stasjon. Totale produksjonsestimater per stasjon er gitt som summen av produksjonen av alle taxa på hver stasjon. P/B-verdier per stasjon er beregnet fra summert produksjon over summert Biomasse (P/B).\n\nPelagiske dyr, meiofauna og juvenile dyr ble ekskludert fra produksjonsestimater. For kolonidannende dyr er det ikke mulig å bestemme individuell kroppsmasse, og produksjonsbergening innebærer en del usikkerhet. I tillegg er skorpedannende dyr ofte knust. Fragmenter er som regel ekskludert fra beregningene. For hele kolonier, for eksempel koralldyr, er antall beregnet fra antall tellbare kolonier, eller satt til 1 om antall ikke er tilgjengelig. For grabbprøver er det rapportert lite kolonidyr, men for bomtrålprøver utgjør disse dyrene en større del av biomassen. Med hensyn til denne usikkerheten presenteres bentisk sekundærproduksjon både med og uten kolonidannende dyr for begge redskaper."
+    }
+  },
+  "deliverySection": [
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "unitsOfDelivery": "landsfiler",
+          "deliveryMediumName": "Geonorge nedlastning",
+          "deliveryService": {
+            "serviceEndpoint": "https://nedlasting.geonorge.no/api/capabilities/5f912a35-d9af-4324-b32a-9f4199fe0154",
+            "serviceProperty": {
+              "type": "Geonorge nedlastning",
+              "value": "GEONORGE:DOWNLOAD"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "FGDB"
+          },
+          {
+            "formatName": "GML"
+          },
+          {
+            "formatName": "GPKG"
+          },
+          {
+            "formatName": "PostGIS"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "unitsOfDelivery": "landsfiler",
+          "deliveryMediumName": "Atom Feed",
+          "deliveryService": {
+            "serviceEndpoint": "http://nedlasting.geonorge.no/geonorge/ATOM-feeds/BentiskSekundaerproduksjonGrabb_AtomFeedFGDB.xml",
+            "serviceProperty": {
+              "type": "Atom Feed",
+              "value": "W3C:AtomFeed"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "FGDB"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "unitsOfDelivery": "landsfiler",
+          "deliveryMediumName": "Atom Feed",
+          "deliveryService": {
+            "serviceEndpoint": "http://nedlasting.geonorge.no/geonorge/ATOM-feeds/BentiskSekundaerproduksjonGrabb_AtomFeedGML.xml",
+            "serviceProperty": {
+              "type": "Atom Feed",
+              "value": "W3C:AtomFeed"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "GML"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "unitsOfDelivery": "landsfiler",
+          "deliveryMediumName": "Atom Feed",
+          "deliveryService": {
+            "serviceEndpoint": "http://nedlasting.geonorge.no/geonorge/ATOM-feeds/BentiskSekundaerproduksjonGrabb_AtomFeedGPKG.xml",
+            "serviceProperty": {
+              "type": "Atom Feed",
+              "value": "W3C:AtomFeed"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "GPKG"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "unitsOfDelivery": "landsfiler",
+          "deliveryMediumName": "Atom Feed",
+          "deliveryService": {
+            "serviceEndpoint": "http://nedlasting.geonorge.no/geonorge/ATOM-feeds/BentiskSekundaerproduksjonGrabb_AtomFeedPOSTGIS.xml",
+            "serviceProperty": {
+              "type": "Atom Feed",
+              "value": "W3C:AtomFeed"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PostGIS"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "GeoPackage: bentisksekundrproduksjongrabb-20270101",
+          "deliveryService": {
+            "serviceEndpoint": "https://raw.githubusercontent.com/ToreFreddyB/produktspesifikasjon_HI/main/produktspesifikasjon/bentisk-sekundaerproduksjon-produksjonsdata-grabb/bentisksekundrproduksjongrabb-20270101/bentisksekundrproduksjongrabb-20270101.gpkg",
+            "serviceProperty": {
+              "type": "Fil",
+              "value": "Nedlasting"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "GPKG"
+          }
+        ]
+      }
+    }
+  ],
+  "metadataSection": {
+    "metadataStandard": "ISO19115",
+    "metadataStandardVersion": "2003",
+    "metadataDate": "2026-12-15",
+    "language": "nor",
+    "contact": {
+      "organizationName": "Havforskningsinstituttet",
+      "individualName": "datahjelp@hi.no",
+      "logo": "https://register.geonorge.no/data/organizations/971349077_hi_liten.png",
+      "electronicMailAddress": "datahjelp@hi.no",
+      "role": "pointOfContact"
+    },
+    "metadataIdentifier": {
+      "authority": "Geonorge",
+      "code": "5f912a35-d9af-4324-b32a-9f4199fe0154",
+      "codeSpace": "https://kartkatalog.geonorge.no/metadata/",
+      "metadataLinkage": "https://kartkatalog.geonorge.no/metadata/5f912a35-d9af-4324-b32a-9f4199fe0154"
+    }
+  },
+  "additionalReferences": [
+    {
+      "title": "Hjelp",
+      "href": "https://mareano.no/"
+    },
+    {
+      "title": "Produktark",
+      "href": "https://register.geonorge.no/produktark/bentisk-sekundærproduksjon"
+    },
+    {
+      "title": "Produktside",
+      "href": "mareano.no"
+    }
+  ],
+  "chapterAutofill": {
+    "om_spesifikasjonen": 8,
+    "om_produktet": 124,
+    "formaal": 3,
+    "bruksomraade": 36,
+    "omfang": 28,
+    "datainnhold_og_struktur": 0,
+    "referansesystem": 24,
+    "datakvalitet": 46,
+    "datafangst_og_produksjon": 430,
+    "vedlikehold": 4,
+    "presentasjon": 0,
+    "leveranse": 49,
+    "metadata": 13,
+    "tilleggsinformasjon": 436,
+    "datamodell": 413
+  },
+  "specificationContact": "Havforskningsinstituttet, [mona.maria.fuhrmann@hi.no](mailto:mona.maria.fuhrmann@hi.no)"
+}
