@@ -73,7 +73,7 @@
         }
       },
       {
-        "name": "produksjon_kJ_m2_med_kolonidyr",
+        "name": "produksjon_kJ_m2_medKolonidyr",
         "type": "Real",
         "description": "Beregnet bentisk sekundærproduksjon med kolonidannende dyr (Årlig produksjon i kJoule per kvadratmeter)",
         "cardinality": "1",
@@ -82,7 +82,7 @@
         }
       },
       {
-        "name": "produksjon_kJ_m2_uten_kolonidyr",
+        "name": "produksjon_kJ_m2_utenKolonidyr",
         "type": "Real",
         "description": "Beregnet bentisk sekundærproduksjon uten kolonidannende dyr (Årlig produksjon i kJoule per kvadratmeter)",
         "cardinality": "1",

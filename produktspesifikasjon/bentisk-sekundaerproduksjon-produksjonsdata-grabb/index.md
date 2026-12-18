@@ -1,6 +1,6 @@
 ---
 title: "Bentisk sekundærproduksjon (produksjonsdata) grabb"
-updated: "2026-12-15"
+updated: "2026-12-18"
 organization: "Havforskningsinstituttet"
 logo: "https://register.geonorge.no/data/organizations/971349077_hi_liten.png"
 ---
@@ -23,7 +23,7 @@ Norske havområder
 
 > **Denne versjonen av produktspesifikasjonen:** <br>
 > **Opprettet dato:** 15.12.2026<br>
-> **Endret dato:** 15.12.2026<br>
+> **Endret dato:** 18.12.2026<br>
 > **Språk:** nor<br>
 > **Kontaktinformasjon:** Havforskningsinstituttet, [mona.maria.fuhrmann@hi.no](mailto:mona.maria.fuhrmann@hi.no)
 
@@ -142,7 +142,7 @@ Pelagiske dyr, meiofauna og juvenile dyr ble ekskludert fra produksjonsestimater
 
 **Metadatastandardversjon**: 2003
 
-**Metadatadato**: 15.12.2026
+**Metadatadato**: 18.12.2026
 
 **språk**: nor
 
