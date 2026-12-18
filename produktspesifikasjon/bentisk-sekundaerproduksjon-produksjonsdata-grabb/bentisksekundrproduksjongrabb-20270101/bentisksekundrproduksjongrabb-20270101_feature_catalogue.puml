@@ -39,8 +39,8 @@ package "Objekttyper" {
     + lengdegrad [1] : Real
     + breddegrad [1] : Real
     + bunndyp [1] : Integer
-    + produksjon_kJ_m2_med_kolonidyr [1] : Real
-    + produksjon_kJ_m2_uten_kolonidyr [1] : Real
+    + produksjon_kJ_m2_medKolonidyr [1] : Real
+    + produksjon_kJ_m2_utenKolonidyr [1] : Real
     + identifikasjon [1] : Identifikasjon
     + kvalitet [1] : Posisjonskvalitet
     + datauttaksdato [1] : Date

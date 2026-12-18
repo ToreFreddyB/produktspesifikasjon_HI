@@ -69,13 +69,13 @@ Egenskaper
       <td>1</td>
     </tr>
     <tr>
-      <td>produksjon_<wbr />k<wbr />J_<wbr />m2_<wbr />med_<wbr />kolonidyr</td>
+      <td>produksjon_<wbr />k<wbr />J_<wbr />m2_<wbr />med<wbr />Kolonidyr</td>
       <td>Beregnet bentisk sekundærproduksjon med kolonidannende dyr (Årlig produksjon i kJoule per kvadratmeter)</td>
       <td>Real</td>
       <td>1</td>
     </tr>
     <tr>
-      <td>produksjon_<wbr />k<wbr />J_<wbr />m2_<wbr />uten_<wbr />kolonidyr</td>
+      <td>produksjon_<wbr />k<wbr />J_<wbr />m2_<wbr />uten<wbr />Kolonidyr</td>
       <td>Beregnet bentisk sekundærproduksjon uten kolonidannende dyr (Årlig produksjon i kJoule per kvadratmeter)</td>
       <td>Real</td>
       <td>1</td>
