@@ -1,7 +1,7 @@
 metadataId: 5f912a35-d9af-4324-b32a-9f4199fe0154
 output_directory: produktspesifikasjon
 product_slug: bentisk_sekundaerproduksjon_produksjonsdata_grabb
-updated: '2026-12-15'
+updated: '2026-12-18'
 outputs: geopackage
 scopes:
 - name: BentiskSekundærproduksjonGrabb-20270101
